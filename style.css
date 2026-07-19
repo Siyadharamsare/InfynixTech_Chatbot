@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(120deg, #eef2ff, #f8fafc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 380px;
+    height: 580px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Header */
+.header {
+    padding: 14px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    font-weight: 600;
+}
+
+/* Chat */
+#chat-box {
+    flex: 1;
+    padding: 12px;
+    overflow-y: auto;
+}
+
+/* Messages */
+.message {
+    display: flex;
+    margin: 8px 0;
+}
+
+.message span {
+    padding: 10px 14px;
+    border-radius: 14px;
+    max-width: 70%;
+}
+
+/* User */
+.user {
+    justify-content: flex-end;
+}
+.user span {
+    background: #4f46e5;
+    color: white;
+}
+
+/* Bot */
+.bot span {
+    background: #f1f5f9;
+}
+
+/* Typing */
+.typing {
+    display: flex;
+    gap: 4px;
+    margin-left: 10px;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    background: #999;
+    border-radius: 50%;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%,100%{opacity:0.3;}
+    50%{opacity:1;}
+}
+
+/* Suggestions */
+#suggestions {
+    padding: 6px;
+}
+
+#suggestions button {
+    margin: 3px;
+    padding: 6px 10px;
+    border: none;
+    background: #eef2ff;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Input */
+.input-area {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #eee;
+}
+
+#user-input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Buttons */
+button {
+    margin-left: 6px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+#send-btn {
+    background: #4f46e5;
+    color: white;
+    padding: 10px;
+}
+
+.voice-btn {
+    background: #10b981;
+    color: white;
+    padding: 10px;
+}
